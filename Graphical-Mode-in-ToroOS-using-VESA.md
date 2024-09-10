@@ -10,10 +10,10 @@ This document details the design of the graphical subsystem for ToroOS using the
 
 # VESA Graphical Mode
 
-> ## Description
-> > VESA allows for working with high resolutions and greater color depth, making it suitable for both modern hardware and virtual environments.
+## Description
+> VESA allows for working with high resolutions and greater color depth, making it suitable for both modern hardware and virtual environments.
 
-> > ## VESA Mode Features
+> ## VESA Mode Features
 
 > > * Common resolutions: 1024x768, 1280x1024, etc.
 > > * Color depth: Up to 32 bits.
@@ -23,14 +23,14 @@ This document details the design of the graphical subsystem for ToroOS using the
 
 > ## Initialization
 
-> > The graphical mode is initialized via interrupt 0x10. The steps include:
+> The graphical mode is initialized via interrupt 0x10. The steps include:
 
-> > * Searching for supported VESA modes.
-> > * Choosing a compatible resolution.
-> > * Setting the mode through an interrupt 0x10 call.
-> > * Mapping the video buffer.
+> * Searching for supported VESA modes.
+> * Choosing a compatible resolution.
+> * Setting the mode through an interrupt 0x10 call.
+> * Mapping the video buffer.
 
-> ## Basic Graphical Functions
+## Basic Graphical Functions
 Implement:
 
 Draw pixels: Write colors at (x, y) coordinates.
