@@ -13,11 +13,11 @@ This document details the design of the graphical subsystem for ToroOS using the
 ## Description
 VESA allows for working with high resolutions and greater color depth, making it suitable for both modern hardware and virtual environments.
 
-> ## VESA Mode Features
+## VESA Mode Features
 
-> > * Common resolutions: 1024x768, 1280x1024, etc.
-> > * Color depth: Up to 32 bits.
-> > * Video memory: Video memory mapping via VESA BIOS Extension (VBE).
+> * Common resolutions: 1024x768, 1280x1024, etc.
+> * Color depth: Up to 32 bits.
+> * Video memory: Video memory mapping via VESA BIOS Extension (VBE).
 
 # VESA Graphical Mode Configuration
 
