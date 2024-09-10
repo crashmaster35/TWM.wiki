@@ -4,13 +4,13 @@
 
 ## Initial Design Parameters
 
-**Language:** Pascal will be used for development, with object-oriented programming applied only when strictly necessary. This choice ensures simplicity in the codebase and efficient performance.
+* **Language:** Pascal will be used for development, with object-oriented programming applied only when strictly necessary. This choice ensures simplicity in the codebase and efficient performance.
 
-**Graphics Mode**: The window manager will use **VESA (Video Electronics Standards Association)** for the graphical mode. VESA was selected for its simplicity and hardware compatibility, making it a robust solution for rendering graphical elements such as windows, buttons, and text.
+* **Graphics Mode**: The window manager will use **VESA (Video Electronics Standards Association)** for the graphical mode. VESA was selected for its simplicity and hardware compatibility, making it a robust solution for rendering graphical elements such as windows, buttons, and text.
 
-**Communication Protocol:** **IPC (Inter-Process Communication)** will serve as the communication protocol for **ToroWM**. This enables effective and secure communication between applications, the window manager, and other system components.
+* **Communication Protocol:** **IPC (Inter-Process Communication)** will serve as the communication protocol for **ToroWM**. This enables effective and secure communication between applications, the window manager, and other system components.
 
-**Event Handling:** **Hardware interrupts** will handle event processing, including user input like keyboard and mouse events. This method guarantees real-time responsiveness, avoiding delays introduced by polling mechanisms.
+* **Event Handling:** **Hardware interrupts** will handle event processing, including user input like keyboard and mouse events. This method guarantees real-time responsiveness, avoiding delays introduced by polling mechanisms.
 
 ## Key Features (Planned)
 
