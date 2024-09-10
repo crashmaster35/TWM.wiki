@@ -11,7 +11,7 @@ This document details the design of the graphical subsystem for ToroOS using the
 # VESA Graphical Mode
 
 ## Description
-> VESA allows for working with high resolutions and greater color depth, making it suitable for both modern hardware and virtual environments.
+VESA allows for working with high resolutions and greater color depth, making it suitable for both modern hardware and virtual environments.
 
 > ## VESA Mode Features
 
