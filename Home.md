@@ -19,14 +19,17 @@
 1. **User Input Handling:** Handling of keyboard and mouse inputs through an interrupt-driven approach.
 1. **Efficient Resource Use:** A focus on minimizing memory and CPU usage to preserve the lightweight nature of ToroOS.
 
-Current Status: Design Phase
-As of now, ToroWM is still in the design phase. No development has begun, and the project team is working on finalizing the core architecture and technical specifications. Future updates will provide more details on development progress and implementation plans.
+## Current Status: Design Phase
 
-Contributing
-We welcome new contributors! If you are interested in helping shape the development of ToroWM, feel free to join us. We are particularly looking for contributors with experience in the following areas:
+As of now, **ToroWM** is still in the **design phase**. No development has begun, and the project team is working on finalizing the core architecture and technical specifications. Future updates will provide more details on development progress and implementation plans.
 
-Pascal programming (with or without object-oriented practices).
-Graphics programming using VESA or other low-level techniques.
-Event handling via hardware interrupts or similar mechanisms.
-Inter-process communication protocols and implementation.
-Whether you are a seasoned developer or someone looking to learn, we value all contributions. Please check out our [contribution guidelines](https://github.com/crashmaster35/ToroWM/wiki/_new#) (link to be added) to get started, and feel free to open issues or submit pull requests with your ideas. Let’s build something great together!
+## Contributing
+
+We welcome new contributors! If you are interested in helping shape the development of **ToroWM**, feel free to join us. We are particularly looking for contributors with experience in the following areas:
+
+* Pascal programming (with or without object-oriented practices).
+* Graphics programming using VESA or other low-level techniques.
+* Event handling via hardware interrupts or similar mechanisms.
+* Inter-process communication protocols and implementation.
+
+Whether you are a seasoned developer or someone looking to learn, we value all contributions. Feel free to open issues or submit pull requests with your ideas. Let’s build something great together!
