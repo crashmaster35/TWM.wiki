@@ -31,24 +31,29 @@ The graphical mode is initialized via interrupt 0x10. The steps include:
 * Mapping the video buffer.
 
 ## Basic Graphical Functions
+
 Implement:
 
-Draw pixels: Write colors at (x, y) coordinates.
-Draw basic shapes: Rectangles, lines.
-Manipulation of the video buffer.
-Development Plan
-5.1. Phases
+* Draw pixels: Write colors at (x, y) coordinates.
+* Draw basic shapes: Rectangles, lines.
+* Manipulation of the video buffer.
 
-Research: Review documentation on VESA and VBE.
-Design: Define the graphical API and data structures.
-Implementation: Initialize the graphical mode and create basic drawing functions.
-Testing: Validate performance and stability.
-5.2. Required Resources
+# Development Plan
 
-Development environment: Lazarus IDE, Visual Studio Code, or others.
-Compiler: FreePascal.
-Future Considerations
+## Phases
 
-Support for double buffering.
-Graphic acceleration with VirtIO-GPU in the future.
-Adaptability to different resolutions.
+* **Research:** Review documentation on VESA and VBE.
+* **Design:** Define the graphical API and data structures.
+* **Implementation:** Initialize the graphical mode and create basic drawing functions.
+* **Testing:** Validate performance and stability.
+
+## Required Resources
+
+* **Development environment:** Lazarus IDE, Visual Studio Code, or others.
+* **Compiler:** FreePascal.
+
+# Future Considerations
+
+* Support for double buffering.
+* Graphic acceleration with VirtIO-GPU in the future.
+* Adaptability to different resolutions.
