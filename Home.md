@@ -14,10 +14,11 @@
 
 ## Key Features (Planned)
 
-Window Management: Basic operations like opening, moving, resizing, and closing windows.
-Graphics Rendering: Drawing UI elements (windows, icons, text) via VESA.
-User Input Handling: Handling of keyboard and mouse inputs through an interrupt-driven approach.
-Efficient Resource Use: A focus on minimizing memory and CPU usage to preserve the lightweight nature of ToroOS.
+1. **Window Management:** Basic operations like opening, moving, resizing, and closing windows.
+1. **Graphics Rendering:** Drawing UI elements (windows, icons, text) via VESA.
+1. **User Input Handling:** Handling of keyboard and mouse inputs through an interrupt-driven approach.
+1. **Efficient Resource Use:** A focus on minimizing memory and CPU usage to preserve the lightweight nature of ToroOS.
+
 Current Status: Design Phase
 As of now, ToroWM is still in the design phase. No development has begun, and the project team is working on finalizing the core architecture and technical specifications. Future updates will provide more details on development progress and implementation plans.
 
