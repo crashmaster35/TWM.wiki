@@ -15,20 +15,20 @@ VESA allows for working with high resolutions and greater color depth, making it
 
 ## VESA Mode Features
 
-> * Common resolutions: 1024x768, 1280x1024, etc.
-> * Color depth: Up to 32 bits.
-> * Video memory: Video memory mapping via VESA BIOS Extension (VBE).
+* Common resolutions: 1024x768, 1280x1024, etc.
+* Color depth: Up to 32 bits.
+* Video memory: Video memory mapping via VESA BIOS Extension (VBE).
 
 # VESA Graphical Mode Configuration
 
-> ## Initialization
+## Initialization
 
-> The graphical mode is initialized via interrupt 0x10. The steps include:
+The graphical mode is initialized via interrupt 0x10. The steps include:
 
-> * Searching for supported VESA modes.
-> * Choosing a compatible resolution.
-> * Setting the mode through an interrupt 0x10 call.
-> * Mapping the video buffer.
+* Searching for supported VESA modes.
+* Choosing a compatible resolution.
+* Setting the mode through an interrupt 0x10 call.
+* Mapping the video buffer.
 
 ## Basic Graphical Functions
 Implement:
