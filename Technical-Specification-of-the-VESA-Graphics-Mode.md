@@ -1,5 +1,3 @@
-# **Technical Specification of the VESA Graphics Mode**
-
 This section outlines the technical aspects of implementing **VESA** graphics mode in ToroWM. It covers the specific graphical modes to be used, how the video buffer and video memory access will be managed, and how basic drawing functions such as pixels, lines, and rectangles will be implemented. It also details how window management (creation, resizing, and movement) will be handled.
 
 ---
