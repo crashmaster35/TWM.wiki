@@ -1,5 +1,3 @@
-# **System Flow Description in ToroWM**
-
 This section provides a detailed overview of the complete flow, from the boot process of **ToroWM**, the window manager for **ToroKernel**, to the interaction between applications and the graphical environment. All key steps involved in configuring the graphical system, initializing windows, and handling user events are discussed.
 
 ---
